@@ -75,3 +75,10 @@ incendio/produtos/risco/v4/.2026-staging/
 !/Limites_PZ/Limites.prj
 /frontend/public/data/pz/
 /incendio/resultados/pz/
+
+# Pacotes locais de entrega e recuperação da v6.
+/distancia_agua_2014_2025.zip
+/entrega_v6.zip
+/recuperacao_v6.zip
+/recuperacao_v6/
+/v6_cobertura_umidade_precipitacao.zip
